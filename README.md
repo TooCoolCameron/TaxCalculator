@@ -1,3 +1,4 @@
+# PLEASE NOTE - ONLY WORKS IN TERMINAL FOR NOW!
 # TaxCalculator
 C# tax calculator :)
 
