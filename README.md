@@ -1,6 +1,6 @@
 # PLEASE NOTE - ONLY WORKS IN TERMINAL FOR NOW!
 # TaxCalculator
-C# tax calculator :)
+C# tax calculator :) - used for calculating tax based on the total amount of the bill and the tax percentage you choose to go with!
 
 Made while following the Microsoft learn C# course - if you want to learn C# that is the best way in my opinion.
 
